@@ -1,0 +1,15 @@
+{
+  "source": "https://wmts.nlsc.gov.tw/wmts/PHOTO2/default/GoogleMapsCompatible/15/14025/27445",
+  "downloadedAt": "2026-10-23T11:06:04.635Z",
+  "layer": "PHOTO2",
+  "zoom": 15,
+  "row": 14025,
+  "column": 27445,
+  "tileMatrix": "GoogleMapsCompatible",
+  "crs": "EPSG:3857",
+  "contentType": "image/jpeg",
+  "bytes": 31538,
+  "sha256": "9be810c4b9f48d29a72a739f706d905e1356649bccafd05856b2f0637e1e3bef",
+  "captureDate": null,
+  "note": "年度為圖層版本，非實際拍攝日期；保留原始圖磚內容與浮水印"
+}
