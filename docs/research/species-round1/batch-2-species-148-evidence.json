@@ -1,0 +1,28 @@
+{
+  "entry": {
+    "id": "species-148",
+    "label": "石栗",
+    "nameStatus": "source-label",
+    "searchStatus": "blocked-search-access",
+    "queries": [
+      {
+        "query": "石栗 臺北 歷史",
+        "requestURL": "https://www.bing.com/search?q=%E7%9F%B3%E6%A0%97%20%E8%87%BA%E5%8C%97%20%E6%AD%B7%E5%8F%B2",
+        "accessedAt": "2026-10-24T02:34:58.946Z",
+        "httpStatus": null,
+        "outcome": "blocked-search-access",
+        "candidateURLs": [],
+        "resultNotes": "Error: Error: goto: net::ERR_CONNECTION_CLOSED at https://www.bing.com/search?q=%E7%9F%B3%E6%A0%97%20%E8%87%BA%E5%8C%97%20%E6%AD%B7%E5%8F%B2\nCall log:\n  - navigating to \"https://www.bing.com/search?q=%E7%9F%B3%E6%A0%97%20%E8%87%BA%E5%8C%97%20%E6%AD%B7%E5%8F%B2\", waiting until \"load\"\n"
+      }
+    ],
+    "bodyReviews": [],
+    "candidateStoryIds": [],
+    "limitations": "搜尋摘要不是證據；未比對GIS個體。"
+  },
+  "search": {
+    "url": "https://www.bing.com/search?q=%E7%9F%B3%E6%A0%97%20%E8%87%BA%E5%8C%97%20%E6%AD%B7%E5%8F%B2",
+    "text": "",
+    "links": [],
+    "error": "Error: Error: goto: net::ERR_CONNECTION_CLOSED at https://www.bing.com/search?q=%E7%9F%B3%E6%A0%97%20%E8%87%BA%E5%8C%97%20%E6%AD%B7%E5%8F%B2\nCall log:\n  - navigating to \"https://www.bing.com/search?q=%E7%9F%B3%E6%A0%97%20%E8%87%BA%E5%8C%97%20%E6%AD%B7%E5%8F%B2\", waiting until \"load\"\n"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "probes": [
+    {
+      "query": "樟樹 臺北 歷史",
+      "requestURL": "https://www.google.com/search?q=%E6%A8%9F%E6%A8%B9+%E8%87%BA%E5%8C%97+%E6%AD%B7%E5%8F%B2&num=5",
+      "outcome": "blocked-empty-shell",
+      "httpStatus": 200,
+      "accessedAt": "2026-10-24T02:27:17.170Z",
+      "notes": "Extracted only Google Search, no accessible result list."
+    },
+    {
+      "query": "樟樹 臺北 歷史",
+      "requestURL": "https://www.bing.com/search?q=%E6%A8%9F%E6%A8%B9+%E8%87%BA%E5%8C%97+%E6%AD%B7%E5%8F%B2&format=rss",
+      "outcome": "empty-feed-not-verified-negative",
+      "httpStatus": 200,
+      "accessedAt": "2026-10-24T02:27:17.423Z",
+      "notes": "RSS channel metadata but zero item; not treated as absence of history."
+    },
+    {
+      "query": "樟樹 臺北 歷史",
+      "requestURL": "https://html.duckduckgo.com/html/?q=%E6%A8%9F%E6%A8%B9+%E8%87%BA%E5%8C%97+%E6%AD%B7%E5%8F%B2",
+      "outcome": "usable-results",
+      "httpStatus": 200,
+      "accessedAt": "2026-10-24T02:27:23.417Z",
+      "candidateURLs": [
+        "https://tcmb.culture.tw/zh-tw/subject/4894",
+        "https://tcmb.culture.tw/zh-tw/detail?id=504425&indexCode=Culture_Object"
+      ],
+      "notes": "General camphor industry/art results, not sufficient Taipei-specific story."
+    },
+    {
+      "query": "樟樹 臺北 歷史",
+      "requestURL": "https://search.yahoo.com/search?p=%E6%A8%9F%E6%A8%B9+%E8%87%BA%E5%8C%97+%E6%AD%B7%E5%8F%B2",
+      "outcome": "redirect-limit-error",
+      "httpStatus": null,
+      "accessedAt": "2026-10-24",
+      "notes": "web_fetch too many redirects limit3."
+    }
+  ]
+}
